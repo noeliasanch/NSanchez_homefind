@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HomeFind – Your Perfect Home, Discovered</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+
+    <!-- ══════════════════════════
+         HEADER / NAVIGATION
+    ══════════════════════════ -->
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+
+        <a href="index.html" class="logo" aria-label="HomeFind Home">
+          <span class="logo-icon" aria-hidden="true">&#8962;</span>
+          <span class="logo-text">HomeFind</span>
+        </a>
+
+        <ul class="nav-links" role="list">
+          <li><a href="index.html"    class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="listings.html" class="nav-link">Listings</a></li>
+          <li><a href="about.html"    class="nav-link">About</a></li>
+        </ul>
+
+        <a href="listings.html" class="btn btn-primary">Get Started</a>
+
+      </nav>
+    </header>
+
+    <!-- ══════════════════════════
+         MAIN CONTENT
+    ══════════════════════════ -->
+    <main>
+
+      <!-- ── SECTION 1: HERO ── -->
+      <section class="hero" aria-labelledby="hero-heading">
+
+        <div class="hero-content">
+          <p class="hero-eyebrow">Trusted by 50,000+ homeowners</p>
+          <h1 id="hero-heading" class="hero-heading">
+            Find Your<br /><em>Perfect Home</em>
+          </h1>
+          <p class="hero-subtext">
+            Browse thousands of verified listings in your neighborhood.
+            Real homes, real prices, real results.
+          </p>
+
+          <form class="search-bar" role="search" action="listings.html" method="get">
+            <label for="search-input" class="sr-only">Search by city, zip, or address</label>
+            <input
+              id="search-input"
+              type="search"
+              name="q"
+              class="search-input"
+              placeholder="Search by city, zip code, or address..."
+            />
+            <button type="submit" class="btn btn-sage">Search</button>
+          </form>
+
+          <div class="hero-cta-row">
+            <a href="listings.html" class="btn btn-primary">Browse Listings</a>
+            <a href="about.html"    class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
+
+        <figure class="hero-image-wrap">
+          <img
+            src="images/hero-home.svg"
+            alt="Illustrated modern home surrounded by trees"
+            class="hero-image"
+            width="480"
+            height="380"
+          />
+        </figure>
+
+      </section>
+
+      <!-- ── STATS BAND ── -->
+      <div class="stats-band" aria-label="Key statistics">
+        <div class="stat">
+          <span class="stat-number">50K+</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">12K+</span>
+          <span class="stat-label">Active Listings</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">98%</span>
+          <span class="stat-label">Satisfaction Rate</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+
+      <!-- ── SECTION 2: FEATURED LISTINGS ── -->
+      <section class="section listings-section" aria-labelledby="listings-heading">
+
+        <div class="section-header">
+          <h2 id="listings-heading" class="section-title">Featured Listings</h2>
+          <a href="listings.html" class="section-link">View all &#8594;</a>
+        </div>
+
+        <div class="cards-grid">
+
+          <article class="card">
+            <figure class="card-image-wrap">
+              <img
+                src="images/listing-1.svg"
+                alt="Modern home on Willow Glen Drive, San Jose CA"
+                class="card-image"
+                width="360"
+                height="200"
+              />
+              <span class="card-tag">For Sale</span>
+            </figure>
+            <div class="card-body">
+              <p class="card-price">$1,450,000</p>
+              <p class="card-address">Willow Glen Dr, San Jose, CA</p>
+              <p class="card-specs">4 Bed &middot; 3 Bath &middot; 2,100 sqft</p>
+              <a href="listings.html" class="btn btn-sage-sm">View Details</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure class="card-image-wrap">
+              <img
+                src="images/listing-2.svg"
+                alt="Craftsman home on Maple Ave, Sunnyvale CA"
+                class="card-image"
+                width="360"
+                height="200"
+              />
+              <span class="card-tag">For Sale</span>
+            </figure>
+            <div class="card-body">
+              <p class="card-price">$1,875,000</p>
+              <p class="card-address">Maple Ave, Sunnyvale, CA</p>
+              <p class="card-specs">4 Bed &middot; 2.5 Bath &middot; 2,400 sqft</p>
+              <a href="listings.html" class="btn btn-sage-sm">View Details</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure class="card-image-wrap">
+              <img
+                src="images/listing-3.svg"
+                alt="Cozy condo on Castro Street, Mountain View CA"
+                class="card-image"
+                width="360"
+                height="200"
+              />
+              <span class="card-tag">For Rent</span>
+            </figure>
+            <div class="card-body">
+              <p class="card-price">$3,800 / mo</p>
+              <p class="card-address">Castro St, Mountain View, CA</p>
+              <p class="card-specs">2 Bed &middot; 2 Bath &middot; 1,050 sqft</p>
+              <a href="listings.html" class="btn btn-sage-sm">View Details</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ── SECTION 3: WHY HOMEFIND ── -->
+      <section class="section why-section" aria-labelledby="why-heading">
+
+        <div class="why-text">
+          <h2 id="why-heading" class="section-title">Why HomeFind?</h2>
+          <p class="why-body">
+            We've helped over 50,000 families find homes they love. From your
+            first apartment to your forever home, our platform makes every step
+            simple, transparent, and stress-free.
+          </p>
+          <a href="about.html" class="btn btn-primary">Our Story</a>
+        </div>
+
+        <ul class="features-list" role="list">
+          <li class="feature-item">
+            <span class="feature-icon" aria-hidden="true">&#128269;</span>
+            <div>
+              <h3 class="feature-title">Smart Search</h3>
+              <p class="feature-desc">Filter by price, size, neighborhood, school district, and more.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon" aria-hidden="true">&#9989;</span>
+            <div>
+              <h3 class="feature-title">Verified Listings</h3>
+              <p class="feature-desc">Every listing is reviewed by our team before it goes live.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon" aria-hidden="true">&#129309;</span>
+            <div>
+              <h3 class="feature-title">Trusted Agents</h3>
+              <p class="feature-desc">Connect with licensed agents who know your local market.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon" aria-hidden="true">&#128205;</span>
+            <div>
+              <h3 class="feature-title">Neighborhood Insights</h3>
+              <p class="feature-desc">Walk scores, transit access, crime data, and school ratings.</p>
+            </div>
+          </li>
+        </ul>
+
+      </section>
+
+    </main>
+
+    <!-- ══════════════════════════
+         FOOTER
+    ══════════════════════════ -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+
+        <div class="footer-brand">
+          <span class="logo-icon" aria-hidden="true">&#8962;</span>
+          <span class="logo-text">HomeFind</span>
+          <p class="footer-tagline">Your perfect home, discovered.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="listings.html">Listings</a>
+          <a href="about.html">About</a>
+        </nav>
+
+      </div>
+      <p class="footer-copy">&copy; 2025 HomeFind. All rights reserved.</p>
+    </footer>
+
+  </body>
+</html>

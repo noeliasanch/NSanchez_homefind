@@ -1,0 +1,599 @@
+/* ================================
+   HomeFind - styles.css
+   Colors used:
+   Navy:       #1A2846
+   Dark Navy:  #10192D
+   Sage green: #7EA084
+   Light sage: #D6E4D8
+   Dark sage:  #507455
+   White:      #ffffff
+   Light gray: #f5f6f7
+   Gray text:  #6b7280
+   Border:     #e5e7eb
+================================ */
+
+/* --------------------------------
+   GENERAL / BASE STYLES
+-------------------------------- */
+
+body {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  color: #1A2846;
+  background-color: #f5f6f7;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  color: #1A2846;
+}
+
+p {
+  line-height: 1.6;
+  color: #6b7280;
+}
+
+a {
+  text-decoration: none;
+  color: #1A2846;
+}
+
+img {
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* --------------------------------
+   BUTTONS
+-------------------------------- */
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: #1A2846;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #263961;
+}
+
+.btn-sage {
+  background-color: #7EA084;
+  color: #ffffff;
+  padding: 10px 20px;
+}
+
+.btn-sage:hover {
+  background-color: #507455;
+}
+
+.btn-sage-sm {
+  display: inline-block;
+  background-color: #D6E4D8;
+  color: #507455;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-sage-sm:hover {
+  background-color: #7EA084;
+  color: #ffffff;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: 10px 24px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.btn-outline:hover {
+  background-color: #ffffff;
+  color: #1A2846;
+}
+
+/* --------------------------------
+   HEADER AND NAVIGATION
+-------------------------------- */
+
+.site-header {
+  background-color: #10192D;
+  padding: 0 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.logo-icon {
+  color: #7EA084;
+  font-size: 22px;
+}
+
+.logo-text {
+  color: #ffffff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-link {
+  color: #d1d5db;
+  font-size: 15px;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+}
+
+.nav-link.active {
+  color: #ffffff;
+  border-bottom: 2px solid #7EA084;
+  padding-bottom: 4px;
+}
+
+/* --------------------------------
+   HERO SECTION
+-------------------------------- */
+
+.hero {
+  background-color: #1A2846;
+  padding: 70px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-content {
+  max-width: 540px;
+}
+
+.hero-eyebrow {
+  color: #7EA084;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.hero-heading {
+  font-size: 54px;
+  color: #ffffff;
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+
+.hero-heading em {
+  color: #7EA084;
+  font-style: italic;
+}
+
+.hero-subtext {
+  font-size: 17px;
+  color: #D6E4D8;
+  margin-bottom: 30px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 6px 6px 6px 16px;
+  max-width: 540px;
+  margin-bottom: 24px;
+  gap: 8px;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #1A2846;
+  background: transparent;
+  font-family: Georgia, serif;
+}
+
+.search-input::placeholder {
+  color: #9ca3af;
+}
+
+.hero-cta-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hero-image-wrap {
+  width: 420px;
+  flex-shrink: 0;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+}
+
+/* --------------------------------
+   STATS BAND
+-------------------------------- */
+
+.stats-band {
+  display: flex;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.stat {
+  flex: 1;
+  text-align: center;
+  padding: 28px 16px;
+  border-right: 1px solid #e5e7eb;
+}
+
+.stat:last-child {
+  border-right: none;
+}
+
+.stat-number {
+  display: block;
+  font-size: 30px;
+  font-weight: bold;
+  color: #1A2846;
+  font-family: Georgia, serif;
+}
+
+.stat-label {
+  display: block;
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+/* --------------------------------
+   SHARED SECTION STYLES
+-------------------------------- */
+
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 70px 40px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-size: 34px;
+  color: #1A2846;
+}
+
+.section-link {
+  font-size: 14px;
+  font-weight: bold;
+  color: #507455;
+}
+
+.section-link:hover {
+  color: #7EA084;
+}
+
+/* --------------------------------
+   LISTING CARDS
+-------------------------------- */
+
+.listings-section {
+  background-color: #f5f6f7;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.13);
+}
+
+.card-image-wrap {
+  position: relative;
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  background-color: #D6E4D8;
+}
+
+.card-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: #1A2846;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.card-body {
+  padding: 18px 20px 20px;
+}
+
+.card-price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1A2846;
+  margin-bottom: 4px;
+  font-family: Georgia, serif;
+}
+
+.card-address {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 2px;
+}
+
+.card-specs {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 14px;
+}
+
+/* --------------------------------
+   WHY HOMEFIND SECTION
+-------------------------------- */
+
+.why-section {
+  background-color: #ffffff;
+  padding: 70px 40px;
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.why-text {
+  max-width: 380px;
+}
+
+.why-text .section-title {
+  margin-bottom: 16px;
+}
+
+.why-body {
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.features-list {
+  max-width: 480px;
+}
+
+.feature-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.feature-icon {
+  background-color: #D6E4D8;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.feature-title {
+  font-size: 15px;
+  font-weight: bold;
+  color: #1A2846;
+  margin-bottom: 4px;
+}
+
+.feature-desc {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* --------------------------------
+   FOOTER
+-------------------------------- */
+
+.site-footer {
+  background-color: #10192D;
+  color: #ffffff;
+  padding: 40px 40px 24px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto 24px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-tagline {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 6px;
+  width: 100%;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-nav a {
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+.footer-nav a:hover {
+  color: #7EA084;
+}
+
+.footer-copy {
+  font-size: 12px;
+  color: #6b7280;
+  text-align: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-top: 20px;
+  border-top: 1px solid #263961;
+}
+
+/* --------------------------------
+   SUBPAGE - PAGE HERO BANNER
+-------------------------------- */
+
+.page-hero {
+  background-color: #1A2846;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.page-hero-title {
+  font-size: 46px;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.page-hero-sub {
+  font-size: 17px;
+  color: #D6E4D8;
+}
+
+/* --------------------------------
+   LISTINGS PAGE - FILTER BUTTONS
+-------------------------------- */
+
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.filter-chip {
+  font-family: Georgia, serif;
+  font-size: 13px;
+  padding: 8px 20px;
+  border-radius: 30px;
+  border: 2px solid #e5e7eb;
+  background-color: #ffffff;
+  color: #6b7280;
+  cursor: pointer;
+}
+
+.filter-chip:hover {
+  border-color: #7EA084;
+  color: #507455;
+}
+
+.filter-chip.active {
+  background-color: #7EA084;
+  border-color: #7EA084;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* --------------------------------
+   ABOUT PAGE - TEAM CARDS
+-------------------------------- */
+
+.team-card {
+  text-align: center;
+}
+
+.team-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: #D6E4D8;
+  color: #507455;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 24px auto 0;
+}
